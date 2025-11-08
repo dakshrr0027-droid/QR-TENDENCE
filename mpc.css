@@ -1,0 +1,107 @@
+body{
+    font-family: Chalkduster, fantasy;
+    background: black;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+h1{
+    color:rgb(6, 98, 90);
+    margin-bottom: 40px;
+    font-size: 60px;
+    filter: drop-shadow(15px 15px 15px rgb(6, 98, 90) );
+}
+h2{ font-family:Arial, Helvetica, sans-serif;
+    color:rgb(6, 98, 90);
+    border: wheat;
+    }
+
+.container{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+#reader{ background-color: rgb(25, 143, 103);
+         border-radius: 5px;
+         }
+
+.section{
+    background: black;
+    padding: 20px;
+    margin: 10px;
+    box-shadow: 0 4px 29px aquamarine;
+    border-radius: 10px;
+    width: 320px;
+}.section:hover{
+    box-shadow: 0 4px 45px aquamarine;
+}
+
+            
+
+input{
+    display: block;
+    background-color: whitesmoke;
+    width: 90%;
+    margin: 10px auto;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+}
+
+button{
+    background:rgb(55, 3, 68);
+    color: wheat;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: rgb(76, 5, 94);
+}
+
+#qrcode{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    min-height: 180px;
+    
+}
+
+.qr-canvas, #qrcode img{
+    width: 180px !important;
+    height: 180px !important;
+
+}
+
+.attendance-section{
+    margin-top: 30px;
+    padding: 20px;
+    background: black;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 6px 30px aquamarine;
+    border-radius: 10px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    font-family:Bahnschrift SemiBold;;
+}
+
+th,td{
+    border: 1px solid beige;
+    padding: 10px;
+}
+
+th{
+    background-color:rgb(55, 3, 68); 
+    color: burlywood;
+    font-family: Bahnschrift SemiBold;
+}
